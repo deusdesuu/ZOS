@@ -171,11 +171,11 @@ bool BigNum::operator>=(const BigNum& other) const {
 
 BigNum BigNum::operator+(const BigNum& other) const {
 	BigNum r;
-	if (sign == other.sign) {                             // оба "+" или оба "-"
+	if (sign == other.sign) {
 		r.digits = addAbs(digits, other.digits);
 		r.sign = sign;
 	}
-	else {                                                // знаки разные — вычитаем модули
+	else {
 		int c = cmpAbs(digits, other.digits);
 		if (c == 0) {
 			r.digits.assign(1, 0);
@@ -367,12 +367,12 @@ void task3() {
 			word.push_back(c - 'A' + 'a');
 		}
 		else if (!word.empty()) {
-			++dict[word];                       // разделитель — слово закончилось
+			++dict[word];
 			word.clear();
 		}
 	}
 	if (!word.empty()) {
-		++dict[word];                           // последнее слово, если файл без перевода строки
+		++dict[word];
 	}
 
 	std::pair<std::string, int> max;
