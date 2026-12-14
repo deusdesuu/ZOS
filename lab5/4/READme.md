@@ -62,6 +62,8 @@ CloseHandle(hJob);
 
 <img width="502" height="474" alt="image" src="https://github.com/user-attachments/assets/d5b6936a-1649-477d-a8db-4b7d32221c71" />
 
+.
+
 <img width="481" height="147" alt="image" src="https://github.com/user-attachments/assets/982fbea2-7aff-41d5-a534-47e49c936e0d" />
 
 - умножение больших чисел было реализовано при помощи алгоритма Кароцубы (специально для этого предназначенного)
